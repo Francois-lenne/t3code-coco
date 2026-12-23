@@ -189,6 +189,12 @@ const PACKAGE_FIELD_TEXT: ReadonlyMap<string, string | Msg> = new Map([
     msg("Path to the fx binary. All fx instances on this machine share its fx login."),
   ],
   ["Path to the Kiro CLI binary.", msg("Path to the Kiro CLI binary.")],
+  ["Path to the Cortex Code CLI binary.", msg("Path to the Cortex Code CLI binary.")],
+  ["Snowflake connection", msg("Snowflake connection")],
+  [
+    "Connection name from your Snowflake config. Leave empty to use the active connection.",
+    msg("Connection name from your Snowflake config. Leave empty to use the active connection."),
+  ],
   [
     "Path to the Muse Code binary on this environment. Sign in with muse login on that host.",
     msg("Path to the Muse Code binary on this environment. Sign in with muse login on that host."),

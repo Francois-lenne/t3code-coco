@@ -37,6 +37,11 @@ export const PROVIDER_CHIP_ICONS: Readonly<
     source: require("../../assets/context-chip-icons/provider-codex.png"),
     tintsIcon: true,
   },
+  cortex: {
+    source: require("../../assets/context-chip-icons/provider-cortex.png"),
+    tintsIcon: false,
+    accent: "#29B5E8",
+  },
   cursor: {
     source: require("../../assets/context-chip-icons/provider-cursor.png"),
     tintsIcon: true,

@@ -294,6 +294,12 @@ const shouldRetainMissingProviderModels = (provider: ServerProvider): boolean =>
     return true;
   }
 
+  if (provider.driver === ProviderDriverKind.make("cortex")) {
+    // Cortex lists the account's models only in an open session, so a ready probe before the
+    // first one has none.
+    return provider.status !== "ready" || provider.modelsIncomplete === true;
+  }
+
   if (provider.driver === ProviderDriverKind.make("claudeAgent")) {
     // Claude Code keeps one gateway model cache per Claude home, for one base URL at a time, so a
     // ready probe can omit this instance's gateway models after another instance or a terminal

@@ -333,6 +333,12 @@ const configFiles = Effect.fn("AgentMcpServers.configFiles")(function* (
       parse: parseMcpServersJson,
     },
     {
+      agent: "Cortex Code",
+      driver: ProviderDriverKind.make("cortex"),
+      path: path.join(dir("SNOWFLAKE_HOME", ".snowflake"), "cortex", "mcp.json"),
+      parse: parseMcpServersJson,
+    },
+    {
       agent: "Antigravity",
       driver: ProviderDriverKind.make("antigravity"),
       path: path.join(home, ".gemini", "antigravity", "mcp_config.json"),
